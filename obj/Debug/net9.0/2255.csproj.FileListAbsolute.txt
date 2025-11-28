@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\2255\bin\Debug\net9.0\2255.exe
+C:\Users\andre\OneDrive\Рабочий стол\2255\bin\Debug\net9.0\2255.deps.json
+C:\Users\andre\OneDrive\Рабочий стол\2255\bin\Debug\net9.0\2255.runtimeconfig.json
+C:\Users\andre\OneDrive\Рабочий стол\2255\bin\Debug\net9.0\2255.dll
+C:\Users\andre\OneDrive\Рабочий стол\2255\bin\Debug\net9.0\2255.pdb
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.dll
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\refint\2255.dll
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.pdb
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\2255.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Рабочий стол\2255\obj\Debug\net9.0\ref\2255.dll
